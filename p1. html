@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+</head>
+
+<body>
+    <!-- Moving Text 1 -->
+    <marquee>Basic HTML Tags</marquee>
+    <!-- Headings -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+    <!-- Paragraph 2-->
+    <p>This is a paragraph demonstrating basic HTML tags. You can use it to
+        add descriptive text to your web page.</p>
+    <!-- Horizontal Line 3-->
+    <hr>
+    <!-- Line Break 4-->
+    <p>This is a line before a line break.<br>Here is the text after the line
+        break.</p>
+    <!-- Block Quote 5-->
+    <blockquote>
+        "This is a block quote. It is used to display a quoted section in your
+        document."
+    </blockquote>
+    <!-- Preformatted Text 6-->
+    <pre>
+ Preformatted text preserves spaces,
+ line breaks, and the formatting
+ exactly as it appears.
+ </pre>
+    <!-- Logical Styles 7-->
+    <p>
+        <b>Bold Text</b><br>
+        <i>Italic Text</i><br>
+        <u>Underlined Text</u><br>
+        H<sub>2</sub>O (Subscript)<br>
+        E = mc<sup>2</sup> (Superscript)<br>
+        <strong>Strong Text</strong><br>
+        <em>Emphasized Text</em>
+    </p>
+</body>
+
+</html>
+<em>emphasized</em>
+</P>
+</body>
+
+</html>
