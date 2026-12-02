@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Table</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            text-align: center;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        tfoot {
+            background-color: #d9d9d9;
+            font-weight: bold;
+        }
+
+
+
+        .lab {
+            background-color: #ffcccc;
+        }
+
+        .elective {
+            background-color: #ccffcc;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Class Time Table</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>9:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>12:00 - 1:00</th>
+                <th>1:00 - 2:00</th>
+                <th>2:00 - 3:00</th>
+                <th>3:00 - 4:00</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>Math</td>
+                <td>English</td>
+                <td class="lab" colspan="2">Physics Lab</td>
+                <td rowspan="5">Lunch</td>
+                <td>History</td>
+                <td class="elective">Elective 1</td>
+
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Biology</td>
+                <td>Chemistry</td>
+                <td>Math</td>
+                <td>English</td>
+                <td class="lab">Computer Lab</td>
+                <td>Sports</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>History</td>
+                <td class="elective">Elective 2</td>
+                <td class="lab">Chemistry Lab</td>
+                <td>Math</td>
+                <td>English</td>
+                <td>Biology</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>English</td>
+                <td>Physics</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Biology</td>
+                <td class="elective">Elective 3</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td class="lab">Physics Lab</td>
+                <td>Math</td>
+                <td>English</td>
+                <td>History</td>
+                <td class="lab">Computer Lab</td>
+                <td>Sports</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="8">End of Week Schedule</td>
+            </tr>
+        </tfoot>
+    </table>
+    <br>
+    <br>
+    <table>
+        <caption>Monthly Budget</caption>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Rent</td>
+                <td>$1,200</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Total</td>
+                <td>$1,200</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+
+</html>
